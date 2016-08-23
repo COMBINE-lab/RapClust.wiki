@@ -43,7 +43,7 @@ Based on the number of replicates in each condition we have to run sailfish mult
 * If you have conda than RapClust can be installed directly from the cloud without any concern for the dependencies.  
 `conda create --name rapclust_env python=3`  
 `source activate rapclust_env `  
-`conda install rapclust`
+`conda install -c k3yavi rapclust`
 * [optional] Below command can be used to install miniconda if conda was not available.  
 `wget https://repo.continuum.io/miniconda/Miniconda3-latest-Linux-x86_64.sh`  
 `bash Miniconda3-latest-Linux-x86_64.sh`

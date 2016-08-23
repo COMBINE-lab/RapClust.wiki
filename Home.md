@@ -4,7 +4,8 @@
 To run RapClust pipeline we need to have the following information beforehand:
 
 **1.** RNA-seq reads of the experiment in two different conditions and possibly multiple replicates.  
-~~~**Note**: Right now RapClust supports two conditions only; We are working on extending the method.
+~~~**Note**: Right now RapClust supports two conditions only; we are working on extending the method.  However, these 
+conditions are used only to attempt to disambiguate between transcript isoforms and transcripts of orthologous genes.  Thus, even if you have more than two conditions, you can group your samples into *pseudo-conditions* (i.e. choosing a single major factor to differentiate between the groups), and RapClust will still produce a useful set of clusters.
 
 **2.** *de novo* assembly (set of contigs) of the RNA-seq reads. Assembly can be performed using trinity which can be found [here](https://github.com/trinityrnaseq/trinityrnaseq/wiki).  
 ~~~**Note**: Input assembly can be from any standard assembler, trinity is used just as an example here.
